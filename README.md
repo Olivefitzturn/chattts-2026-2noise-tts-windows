@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="ChatTTS 2026 logo" width="96"></p>
 <h1 align="center">ChatTTS 2026</h1>
 <p align="center">Generative dialogue TTS from 2noise: local Chinese and English speech with laughter, pauses and speaker control, a Gradio WebUI and a command line</p>
+<p align="center"><b>ChatTTS 2026 0.2.5 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -174,6 +175,14 @@ Published on 10 April 2026: partial DirectML support, a fix for RuntimeError: na
 Both are captures of the official Gradio page from examples/web/webui.py, rendered locally with the repository's own script on 31 December 2026. The first shows the default state with the Chinese example in Input Text, the Timbre dropdown, seeds, Speaker Embedding and DVAE Coefficient. The second shows the same page after selecting the English example What is your favorite english food?, with the Examples table visible at the bottom.
 
 </details>
+
+<details>
+<summary>Where can I download ChatTTS 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the ChatTTS 2026 0.2.5 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: chattts 2026 free download, chattts 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
